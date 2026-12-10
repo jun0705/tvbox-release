@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "2.2",
-  "notes": "源有效性检测 v2.2（versionCode 2）",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "notes": "源有效性检测 v1.0（versionCode 1）",
   "apk": "app-release.apk"
 }
