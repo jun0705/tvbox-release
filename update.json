@@ -1,6 +1,6 @@
 {
   "versionCode": 1,
   "versionName": "1.0",
-  "notes": "源有效性检测 v1.0（versionCode 1）",
+  "notes": "初始版本，后续由 Actions 自动更新。",
   "apk": "app-release.apk"
 }
